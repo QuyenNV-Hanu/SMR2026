@@ -79,6 +79,6 @@ public class Loops {
 		for (int b = 0; b < 6; b++) {
 			// do sth
 		}
-		System.out.println("B: " + b); // Error: Not declared yet
+//		System.out.println("B: " + b); // Error: Not declared yet
 	}
 }
